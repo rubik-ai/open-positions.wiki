@@ -8,7 +8,7 @@ We are looking for a Front-End Web Developer who is motivated to combine the art
 - Build reusable code and libraries for future use.
 - Assure that all user input is validated before submitting to the back-end.
 
-What You Will Need
+## What You Will Need
 
 - Ability to thrive in a dynamic, fast-paced environment where you must take on multiple responsibilities and do what it takes to get things done.
 - Extensive experience in Angular and react. Web fundamentals like HTML, JavaScript, and CSS.
@@ -16,7 +16,7 @@ What You Will Need
 - Proficient understanding of cross-browser compatibility issues and ways to work around them.
 - Good understanding of SEO principles and ensuring that the application will adhere to them.
 
-Nice To Have
+## Nice To Have
 
 - Interest and ability to learn other coding languages as needed.
 - Basic understanding of server-side CSS pre-processing platforms.

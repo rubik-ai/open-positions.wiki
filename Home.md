@@ -9,3 +9,6 @@ Rubik offers a highly competitive compensation and benefits package including me
  
 > Rubik is proud to be an equal opportunity workplace. 
 
+## How to Apply? 
+
+Send us a note on careers@rubik.ai with your latest resume.  

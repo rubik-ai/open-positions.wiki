@@ -2,7 +2,7 @@ We are looking for a Front-End Web Developer who is motivated to combine the art
 
 ## Responsibilities
 
-- Having 2 to 5 Years of Relevant UI/UX Design Experience.
+- Having 2 to 5 Years of Relevant UI/UX Development Experience.
 - Collaborate with Product and Engg team to enhance to solve any challenge arising on any stage.
 - Optimize application for maximum speed and scalability.
 - Build reusable code and libraries for future use.

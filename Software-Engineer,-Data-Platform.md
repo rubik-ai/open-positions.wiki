@@ -1,3 +1,5 @@
+[< Back](https://github.com/rubik-ai/open-positions/wiki)
+
 ## Role
 As a member of our engineering team, here is what we’ll be looking for you to bring –
 
@@ -36,3 +38,6 @@ Qualifications, Skills, and Experience
 - Knowledge of streaming ecosystem, e.g. Apache Spark, Kafka, Beam etc.
 - Familiarity with Hadoop ecosystem, e.g. HDFS, Hive, HBase etc.
 - Familiarity with various operating systems (Linux, Mac OS, Windows)
+
+## How to Apply? 
+Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%Software%20Engineer) with your latest resume. 

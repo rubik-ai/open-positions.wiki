@@ -32,4 +32,4 @@ Strong stakeholder management and interaction experience at different levels
 You will also spend a good amount of time with our engineering team based in Indore
 
 ## How to Apply? 
-Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%20Lead%20Engineer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20Lead%20Engineer) with your latest resume. 

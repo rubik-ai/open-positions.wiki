@@ -1,3 +1,4 @@
+[< Back](https://github.com/rubik-ai/open-positions/wiki)
 
 ## Role
 As a leader of our engineering team, here is what we’ll be looking for you to bring –

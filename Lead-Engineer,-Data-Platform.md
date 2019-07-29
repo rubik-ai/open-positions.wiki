@@ -30,4 +30,6 @@ Strong stakeholder management and interaction experience at different levels
 - You will have to travel to customer offices in India and the US
 - You have hands-on experience with the right technologies needed to be successful in this role – Apache Spark, Kafka, Hadoop, Kubernetes, R, Python, etc.
 You will also spend a good amount of time with our engineering team based in Indore
- 
+
+## How to Apply? 
+Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%20Lead%20Engineer) with your latest resume. 

@@ -48,4 +48,4 @@ Qualifications, Skills, and Experience
 - Excellent understanding of project estimating, and ability to communicate issues and risks that might impact development timeline, budget or resources
 
 ## How to Apply? 
-Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%Senior%20Software%20Engineer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%Senior%20Software%20Engineer) with your latest resume. 

@@ -1,3 +1,5 @@
+[< Back](https://github.com/rubik-ai/open-positions/wiki)
+
 We are looking for a Front-End Web Developer who is motivated to combine the art of design with the art of programming. 
 
 ## Responsibilities
@@ -21,3 +23,6 @@ We are looking for a Front-End Web Developer who is motivated to combine the art
 - Interest and ability to learn other coding languages as needed.
 - Basic understanding of server-side CSS pre-processing platforms.
 - Understanding of code versioning tools like GitHub.
+
+## How to Apply? 
+Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%20UI%20Developer) with your latest resume. 

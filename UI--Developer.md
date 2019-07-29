@@ -25,4 +25,4 @@ We are looking for a Front-End Web Developer who is motivated to combine the art
 - Understanding of code versioning tools like GitHub.
 
 ## How to Apply? 
-Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%20UI%20Developer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20UI%20Developer) with your latest resume. 

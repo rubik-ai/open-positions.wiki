@@ -30,4 +30,4 @@ The Technical Writer will be a part of a product development team. The Technical
 - Must be able to provide writing samples
 
 ## How to Apply? 
-Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%20Technical%20Writer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20Technical%20Writer) with your latest resume. 

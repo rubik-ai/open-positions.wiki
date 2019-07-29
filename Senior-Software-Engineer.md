@@ -1,3 +1,5 @@
+[< Back](https://github.com/rubik-ai/open-positions/wiki)
+
 ## Role
 As a senior member of our engineering team, here is what we’ll be looking for you to bring –
 
@@ -44,3 +46,6 @@ Qualifications, Skills, and Experience
 - Familiarity with Hadoop ecosystem, e.g. HDFS, Hive, HBase etc.
 - Familiarity with various operating systems (Linux, Mac OS, Windows)
 - Excellent understanding of project estimating, and ability to communicate issues and risks that might impact development timeline, budget or resources
+
+## How to Apply? 
+Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%Senior%20Software%20Engineer) with your latest resume. 

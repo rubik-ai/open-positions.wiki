@@ -40,4 +40,4 @@ Qualifications, Skills, and Experience
 - Familiarity with various operating systems (Linux, Mac OS, Windows)
 
 ## How to Apply? 
-Send us a note on [careers at rubik](mailto:careers@rubik.ai?subject=Application:%Software%20Engineer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%Software%20Engineer) with your latest resume. 

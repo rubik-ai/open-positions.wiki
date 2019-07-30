@@ -22,7 +22,7 @@ We began [Rubik](https://rubik.ai/careers.html) because we have a passion for so
 - [Data Engineer](https://github.com/rubik-ai/open-positions/wiki/Data-Engineer)
 - [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)
 - [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
-[UI Developer](https://github.com/rubik-ai/open-positions/wiki/UI--Developer)
+- [UI Developer](https://github.com/rubik-ai/open-positions/wiki/UI--Developer)
 
 ## How to Apply? 
 

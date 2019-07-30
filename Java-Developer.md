@@ -33,6 +33,5 @@ Java developer responsibilities include designing, developing and delivering **h
 - [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
 - [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India)
 
-
 ## How to Apply? 
 Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20Java%20Developer) with your latest resume. 

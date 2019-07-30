@@ -18,6 +18,7 @@ Python developer responsibilities include designing, developing and delivering *
 ## Requirements
 - BS/MS degree in Computer Science, Engineering or a related subject, with at least 2 years of relevant work experience
 - Strong computer science fundamentals in algorithms, data structures, databases, operating systems, etc.
+- Profound insight of [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming) paradigm
 - Understanding of distributed/scalable systems
 - Excellent knowledge of relational databases and SQL
 - Working experience as a Python Developer

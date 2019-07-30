@@ -9,6 +9,21 @@ We began [Rubik](https://rubik.ai/careers.html) because we have a passion for so
  
 > [Rubik](https://rubik.ai/careers.html) is proud to be an equal opportunity workplace. 
 
+## Current Openings
+
+### Hyderabad, India
+- [Director of Engineering, Data Platform](https://github.com/rubik-ai/open-positions/wiki/Director-of-Engineering,-Data-Platform)
+- [Data Engineer](https://github.com/rubik-ai/open-positions/wiki/Data-Engineer)
+- [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)
+- [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
+- [Technical Writer](https://github.com/rubik-ai/open-positions/wiki/Technical-Writer)
+
+### Indore, India
+- [Data Engineer](https://github.com/rubik-ai/open-positions/wiki/Data-Engineer)
+- [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)
+- [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
+[UI Developer](https://github.com/rubik-ai/open-positions/wiki/UI--Developer)
+
 ## How to Apply? 
 
 Send us a note on careers@rubik.ai with your latest resume.  

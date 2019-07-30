@@ -4,6 +4,7 @@
 As a member of our engineering team, here is what we’ll be looking for you to bring –
 
 - A shared passion for all things data. You know how data and insights can help enterprises and are excited to be creating products to do just that
+- Proven ability to implement next-generation applications, analytical mind with a problem-solving aptitude
 - Passionate for innovation and expertise in Data Engineering
 - Good understanding and application of modern data processing technology stacks
 - Good understanding of streaming data architectures and technologies for real-time and low-latency data processing
@@ -18,17 +19,15 @@ Here’s what you’ll do –
 - Develop software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle
 - Determine operational feasibility by evaluating analysis, problem definition, requirements, solution development, and proposed solutions
 - Document and demonstrate solutions by developing the documentation, flowcharts, layouts, diagrams, charts, code comments, and clear code
+- Support and develop software engineers by providing advice, coaching and educational opportunities; mentor junior and mid-level engineers
 - Improve operations by conducting systems analysis; recommending changes in policies and procedures
 - Collaborate with team to brainstorm and create new products
 - Stay on the leading edge of development practices
-- Passionate about great technologies, especially open source
+- Passionate about new technologies, especially open source
 - Update job knowledge by studying state-of-the-art development tools, programming techniques, and computing equipment; participating in educational opportunities; reading professional publications; maintaining personal networks; participating in professional organizations
 
 ## Requirements
-
-Qualifications, Skills, and Experience
-
-- Bachelor’s degree in computer science or a related field, with at least 1 year of relevant data engineering exposure
+- BS/MS in computer science or a related field, with at least 3 years of relevant data engineering exposure
 - Exposure in all areas of Software Development: including designing, coding, testing, debugging, configuring, and documenting software
 - Experience of developing for multi-tenant environments
 - Good Functional and OOP Design and programming skills
@@ -37,7 +36,12 @@ Qualifications, Skills, and Experience
 - Knowledge of relational databases (e.g. PostgreSQL, MySQL) and NoSQL databases (e.g. MongoDB, Redis, Cassandra)
 - Knowledge of streaming ecosystem, e.g. Apache Spark, Kafka, Beam etc.
 - Familiarity with Hadoop ecosystem, e.g. HDFS, Hive, HBase etc.
+- Familiarity with Cloud ecosystem, e.g. Azure, AWS, Google Cloud
 - Familiarity with various operating systems (Linux, Mac OS, Windows)
 
+## Location
+- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
+- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India)
+
 ## How to Apply? 
-Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%Software%20Engineer) with your latest resume. 
+Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20Data%20Engineer) with your latest resume. 

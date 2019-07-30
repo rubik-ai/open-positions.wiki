@@ -24,5 +24,8 @@ We are looking for a Front-End Web Developer who is motivated to combine the art
 - Basic understanding of server-side CSS pre-processing platforms.
 - Understanding of code versioning tools like GitHub.
 
+## Location
+- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
+
 ## How to Apply? 
 Send us a note on [careers@rubik.ai](mailto:careers@rubik.ai?subject=Application:%20UI%20Developer) with your latest resume. 

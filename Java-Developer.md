@@ -1,6 +1,6 @@
 [< Back](https://github.com/rubik-ai/open-positions/wiki)
 
-We are looking for multiple Java Developers with experience in building high-performing, scalable, enterprise-grade applications.
+We are looking for _multiple_ Java Developers with experience in building high-performing, scalable, enterprise-grade applications.
 
 You will be part of a talented software team that works on mission-critical applications. Java developer roles and responsibilities include managing Java application development while providing expertise in the full software development lifecycle, from concept and design to testing.
 

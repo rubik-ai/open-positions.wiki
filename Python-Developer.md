@@ -1,6 +1,6 @@
 [< Back](https://github.com/rubik-ai/open-positions/wiki)
 
-We are looking for multiple Python Developers to join our engineering team and help us develop and maintain various high-performing, scalable, enterprise-grade applications.
+We are looking for _multiple_ Python Developers to join our engineering team and help us develop and maintain various high-performing, scalable, enterprise-grade applications.
 
 You will be part of a talented software team that works on mission-critical applications. Python developer roles and responsibilities include managing python application development while providing expertise in the full software development lifecycle, from concept and design to testing.
 

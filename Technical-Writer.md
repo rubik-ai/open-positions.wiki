@@ -1,6 +1,6 @@
 [< Back](https://github.com/rubik-ai/open-positions/wiki)
 
-The Technical Writer will be a part of a product development team. The Technical Writer's primary responsibilities will be to research, develop, and write documentation for a technical audience, documenting business scenarios, FAQs, and installation instructions. The Writer must possess a solid understanding of XML and HTML. The writer will work with the Documentation Manager and other writers to define writing assignments.
+The Technical Writer will be a part of a product development team. The Technical Writer's primary responsibilities will be to research, develop, and write documentation for a technical audience, documenting business scenarios, FAQs, and installation instructions. The Writer must possess a solid understanding of HTML and Markdown. The writer will work with the Documentation Manager and other writers to define writing assignments.
  
 ## Roles & Responsibilities
 

@@ -1,6 +1,6 @@
 [< Back](https://github.com/rubik-ai/open-positions/wiki)
 
-We are looking for a Front-End Web Developer who is motivated to combine the art of design with the art of programming. 
+We are looking for multiple Front-End Web Developers who is motivated to combine the art of design with the art of programming. 
 
 ## Responsibilities
 

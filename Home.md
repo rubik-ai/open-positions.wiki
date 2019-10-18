@@ -14,14 +14,14 @@ We began [Rubik](https://rubik.ai/careers.html) because we have a passion for so
 ### Hyderabad, India
 - [Director of Engineering, Data Platform](https://github.com/rubik-ai/open-positions/wiki/Director-of-Engineering,-Data-Platform)
 - [Data Engineer](https://github.com/rubik-ai/open-positions/wiki/Data-Engineer)
-- [Data Architect/Analyst](https://github.com/rubik-ai/open-positions/wiki/Data-Architect--or--Analyst)
+- [Data Architect/Analyst](https://github.com/rubik-ai/open-positions/wiki/Data-Architect-or-Analyst)
 - [Technical Writer](https://github.com/rubik-ai/open-positions/wiki/Technical-Writer)
 - [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
 - [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)
 
 ### Indore, India
 - [Data Engineer](https://github.com/rubik-ai/open-positions/wiki/Data-Engineer)
-- [Data Architect/Analyst](https://github.com/rubik-ai/open-positions/wiki/Data-Architect--or--Analyst)
+- [Data Architect/Analyst](https://github.com/rubik-ai/open-positions/wiki/Data-Architect-or-Analyst)
 - [UI Developer](https://github.com/rubik-ai/open-positions/wiki/UI--Developer)
 - [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
 - [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)

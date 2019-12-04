@@ -25,7 +25,7 @@ We began [Rubik](https://rubik.ai/careers.html) because we have a passion for so
 - [UI Developer](https://github.com/rubik-ai/open-positions/wiki/UI--Developer)
 - [Python Developer](https://github.com/rubik-ai/open-positions/wiki/Python-Developer)
 - [Java Developer](https://github.com/rubik-ai/open-positions/wiki/Java-Developer)
-- [Full Stack Developer](https://github.com/rubik-ai/open-positions/wiki/Full-Stack)
+- [Full Stack Developer](https://github.com/rubik-ai/open-positions/wiki/Full-Stack-Developer)
 ## How to Apply?
 
 Send us a note on careers@rubik.ai with your latest resume.  
